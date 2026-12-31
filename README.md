@@ -96,10 +96,17 @@ Full-resolution files and the walkthrough video are also in the
 - **Live app:** [iot-psi-fawn.vercel.app](https://iot-psi-fawn.vercel.app) (sign-in requires an owner account)
 - **Walkthrough video (MP4):** [Google Drive](https://drive.google.com/file/d/1Avh6KderiJp1RrXKk8IPqqrhUErXIBCA/view)
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Source code
 
 The source code is kept in a **private repository**. It is available on request for hiring and
 technical review; please get in touch through GitHub.
+
+<p align="center"><img src="assets/source/private-repo.png" width="760" alt="Private repository on GitHub" /><br><sub>The private repository on GitHub.</sub></p>
 
 ## Contact
 
